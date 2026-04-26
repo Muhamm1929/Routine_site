@@ -1,0 +1,11 @@
+{
+  "name": "daily-routine-sync",
+  "version": "1.0.0",
+  "description": "Daily routine app with cloud sync",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@vercel/kv": "^1.0.0"
+  }
+}
