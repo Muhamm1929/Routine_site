@@ -6,6 +6,6 @@
     "dev": "vercel dev"
   },
   "dependencies": {
-    "@vercel/kv": "^1.0.0"
+    "@supabase/supabase-js": "^2.39.0"
   }
 }
